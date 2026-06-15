@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title Mapa interactivo Galicia></title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./leaflet.css" >
+    <link rel="stylesheet" href="./main.css" >
+    
+  <script src="minMapas.js"></script>
+  
+    
+
+    
+
+    
+    
+
+</head>
+
+
+<body>
+<div id="contenedor">
+  <div id="opciones">
+    <label for="Mapa Interactivo">Elixa un mapa:</label>
+    <select id="opcionesSelect">
+      <optgroup label="Opcions Poboacionais" id="opcionesP">
+        <option value="Pob" defaultSelected="true">Poboación. Fonte:IGE</option>
+        <option value="Den">Densidade Poboacional.Fonte:IGE</option>
+        <option value="Var">Variación poboación 2012-2022.Fonte:IGE</option>
+        <option value="Fec">Indice Sintético de Fecundidade.Fonte:IGE</option>
+        <option value="Rec">Recambio Poboacional 60-65 anos sobre 15-19.fonte:IGE</option>
+        <option value="Nat">Taxa Bruta de Natalidade.Fonte:IGE</option>
+        <option value="Mor">Taxa Bruta de Mortalidade.Fonte:IGE</option>
+        <option value="Masc">Indice de Masculinidade.Fonte:IGE</option>
+        <option value="IM">Idade Media:Fonte:IGE</option>
+
+
+    </optgroup>
+    <optgroup label="Políticas Sociais" id="OpcionesS">
+      <option value="ResN">Residencias Niño</option>
+      <option value="ResM">Residencias de maiores</option>
+      <option value="Med">Médico/as xerais por municipio</option>
+      <option value="Enf">Enfermeiro/as por municipio</option>
+      <option value="Tra">Traballadores sociais por municipio</option>
+      <option value="Far">Farmacéutico/as por municipio</option>
+    
+    </optgroup>
+        <optgroup label="Variables Económicas" id="OpcionesEco">
+      <option value="Pib">Pib por municipio.2024.IGE(millóns de euros)</option>
+       <option value="Renda">Renda municipal por habitante.2024.IGE(miles de euros)</option>
+    </optgroup>
+  </optgroup>
+  <optgroup label="Variables Migratorias" id="OpcionesMigra">
+    <option value="SaldoT">Saldo migratorio total</option>
+    <option value="SaldoG">Saldo migratorio con o resto de Galicia</option>
+    <option value="SaldoE">Saldo migratorio con fora de Galicia</option>
+    <option value="PorMig">Porcentaxe sobre a poblacion de chegada de migrantes. 2023</option>
+  
+  </optgroup>
+  </select>
+    
+  </div>
+    <div id="map"></div>
+</div>
+    
+
+</body>
+</html>
